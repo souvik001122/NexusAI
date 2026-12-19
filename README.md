@@ -1,4 +1,4 @@
-# NexusAI
+# NexusAI - Agentic Research & Knowledge Copilot
 
 **An agentic research and knowledge copilot for your documents.**
 
